@@ -1,1 +1,1 @@
-Hello World
+In this section of the workshop, you will learn how to use async/await syntax to fetch data from the HackerNews API in your React Native application.
