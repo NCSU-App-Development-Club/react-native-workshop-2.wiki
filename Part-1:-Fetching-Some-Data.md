@@ -43,14 +43,14 @@ In this section of the workshop, you will learn how to use async/await syntax to
    - `try {`
       - This attempts to run the code in its following curly braces. If any errors come up, it stops and moves to the `catch` block.
    - `const res = await fetch("https://hacker-news.firebaseio.com/v0/topstories.json?print=pretty");`
-      - Try to fetch data from the specified URL, waiting on a result before continuing.
+      - Tries to fetch data from the specified URL, waiting on a result before continuing.
    - `const data = await res.json();`
-      - Try to convert the fetched data to a JSON object (an array in this case), waiting on a result before continuing.
+      - Tries to convert the fetched data to a JSON object (an array in this case), waiting on a result before continuing.
    - `setTopStoryIds(data);`
-      - Store the formatted data in `topStoryIds`
+      - Stores the formatted data in `topStoryIds`
    - `catch {`
-      - If any errors come up in the `try {` block, exit the `try {` block and skip to the `catch {` block.
+      - If any errors come up in the `try {` block, exits the `try {` block and skip to the `catch {` block.
    - `setError(true);`
-      - If errors come up, set `error` to true to render an error message (we'll code this later)
+      - If errors come up, sets `error` to true to render an error message (we'll code this later)
    
    For more on async/await, read [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function).
