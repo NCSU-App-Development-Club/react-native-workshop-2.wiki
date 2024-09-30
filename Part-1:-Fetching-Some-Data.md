@@ -54,3 +54,18 @@ In this section of the workshop, you will learn how to use async/await syntax to
       - If errors come up, sets `error` to true to render an error message (we'll code this later)
    
    For more on async/await, read [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function).
+
+3. Add a useEffect statement after the async function definition and before the return statement to call the async function on the initial render:
+   ```ts
+     useEffect(() => {
+       getTopStoryIds();
+     }, [])
+   ```
+   Now when you run your Expo Go preview, the IDs top 500 HackerNews stories will be fetched on the initial render of your application. However, you will not be able to see any of this information, as we haven't added code to display it on the screen.
+
+## Displaying the Data
+1. The following code formats `topStoryIds` in an easily readable string:
+   ```ts
+   JSON.stringify(topStoryIds.slice(0, limit), null, 4)
+   ```
+   Replace the boilerplate text with the code above to display show the contents of `topStoryIds` on the screen.
