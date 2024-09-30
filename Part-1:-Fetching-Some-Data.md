@@ -69,3 +69,27 @@ In this section of the workshop, you will learn how to use async/await syntax to
    JSON.stringify(topStoryIds.slice(0, limit), null, 4)
    ```
    Replace the boilerplate text with the code above to display show the contents of `topStoryIds` on the screen.
+2. Save and reload your Expo Go preview, which should look something like this:
+<p align="center">
+<img src="https://github.com/NCSU-App-Development-Club/react-native-workshop-2/blob/main/wiki-images/RN-2-Part-1-1.jpeg?raw=true" alt="drawing" width="256" style="margin: auto" align="center"/>
+</p>
+
+3. While this works to view the contents of the array, we realistically want to be able to render something on the screen _for each element_ in the list. Thats where the `.map()` methods comes in. Replace the `<Text/>` element containing the formatted JSON expression with the following code:
+   ```ts
+   {
+     topStoryIds.slice(0, limit).map((storyId) => {
+       return <Text key={storyId}>{storyId}</Text>;
+     })
+   }
+   ```
+   The `.map()` methods takes a callback function as an argument.
+   The callback in this example tells React Native to render a `<Text/>` element for each storyId in the with the storyId as its contents _for each storyId_ in the topStoryIds array. The `key` property in `<Text/>` element helps React Native keep track of which items in topStoryIds need to be re-rendered when the array changes, and needs to be unique for each item in the list. In this case, all storyIds are unique, so storyId works as a `key`.
+
+4. Save and refresh your Expo Go preview. Now, it should look something like this:
+<p align="center">
+<img src="https://github.com/NCSU-App-Development-Club/react-native-workshop-2/blob/main/wiki-images/RN-2-Part-1-2.jpeg?raw=true" alt="drawing" width="256" style="margin: auto" align="center"/>
+</p>
+
+   Observe how each story ID is on its own line and not separated by any square brackets or commas.
+
+Next up: [Part 2](https://github.com/NCSU-App-Development-Club/react-native-workshop-2/wiki/Part-2:-Building-HackerNews)
