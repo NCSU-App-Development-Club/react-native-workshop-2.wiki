@@ -59,4 +59,4 @@ Clicking on any of the blue text should open the relevant HackerNews story.
 
 This section is rather difficult - as always, if you need any help, feel free to raise your hand or come up to my desk.
 
-Next up: [Part 3](https://github.com/NCSU-App-Development-Club/react-native-workshop-2/wiki/Part-3:-Final-Touches)
+Next up: [Part 3](https://github.com/NCSU-App-Development-Club/react-native-workshop-2/wiki/Part-3:-Challenge)
