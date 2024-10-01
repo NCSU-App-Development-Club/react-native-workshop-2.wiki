@@ -47,7 +47,7 @@ Calling `fetch()` returns a [Promise](https://developer.mozilla.org/en-US/docs/W
 useEffect() is a built-in React hook that takes two arguments: a callback function and an array of dependencies. The callback function is executed when any of its dependencies changes. There's more to this (too much to cover in this workshop) that you can read [here](https://react.dev/reference/react/useEffect).
 
 
-**Next up:** [Part 2](https://github.com/NCSU-App-Development-Club/react-native-workshop-2/wiki/Part-2:-Building-HackerNews)
+**Next up:** [Part 1](https://github.com/NCSU-App-Development-Club/react-native-workshop-2/wiki/Part-1:-Fetching-Some-Data)
 
 
 
