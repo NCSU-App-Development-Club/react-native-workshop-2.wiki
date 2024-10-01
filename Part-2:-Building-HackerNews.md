@@ -4,8 +4,7 @@ In this section, you will create an interface that allows users to view and read
 1. Create a new directory called `components` in the root of you project. In this new directory, create a file called `ArticleCard.tsx`. Paste the following code into the new `ArticleCard.tsx` file:
    ```ts
    import { Text } from 'react-native'
-   import { useState, useEffect } from 'react'
-   import * as WebBrowser from 'expo-web-browser'
+   import { useState } from 'react'
 
    interface ArticleCardProps {
        itemId: number
