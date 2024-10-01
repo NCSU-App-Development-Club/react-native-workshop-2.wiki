@@ -7,7 +7,7 @@ This workshop is split into four parts:
 - [Part 0: Starting from Scratch + Info Dump](https://github.com/NCSU-App-Development-Club/react-native-workshop-2/wiki/Part-0:-Starting-from-Scratch-+-Info-Dump)
 - [Part 1: Fetching Some Data](https://github.com/NCSU-App-Development-Club/react-native-workshop-2/wiki/Part-1:-Fetching-Some-Data)
 - [Part 2: Building HackerNews](https://github.com/NCSU-App-Development-Club/react-native-workshop-2/wiki/Part-2:-Building-HackerNews)
-- [Part 3: Final Touches](https://github.com/NCSU-App-Development-Club/react-native-workshop-2/wiki/Part-3:-Final-Touches)
+- [Part 3: Final Touches](https://github.com/NCSU-App-Development-Club/react-native-workshop-2/wiki/Part-3:-Challenges)
 
 If you get stuck on anything, feel free to take a peek at the example code on the `checkpoint-*` and `complete`
 branches in the repo. Also feel free to ask me or a teammate for help.
