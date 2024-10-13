@@ -16,3 +16,4 @@ Additional requirements include:
 - The app should support 100 to 500 top articles
 - You should be able to scroll to see more articles
    - Consider using [ScrollView](https://reactnative.dev/docs/scrollview) or [FlatList](https://reactnative.dev/docs/flatlist)
+- Styling can be done with [StyleSheet](https://reactnative.dev/docs/stylesheet)
