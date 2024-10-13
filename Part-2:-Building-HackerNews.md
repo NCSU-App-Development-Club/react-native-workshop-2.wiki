@@ -1,12 +1,12 @@
 In this section, you will create an interface that allows users to view and read the top 10 HackerNews articles. To get there, you'll need to build your own component.
 
-## Building and Using the ArticleCard Component
-1. Create a new directory called `components` in the root of you project. In this new directory, create a file called `ArticleCard.tsx`. Paste the following code into the new `ArticleCard.tsx` file:
+## Building and Using the ArticleLink Component
+1. Create a new directory called `components` in the root of you project. In this new directory, create a file called `ArticleLink.tsx`. Paste the following code into the new `ArticleLink.tsx` file:
    ```ts
    import { Text } from 'react-native'
    import { useState } from 'react'
 
-   interface ArticleCardProps {
+   interface ArticleLinkProps {
        itemId: number
    }
 
@@ -28,7 +28,7 @@ In this section, you will create an interface that allows users to view and read
        descendants?: any
    }
 
-   export default function ArticleCard(props: ArticleCardProps) {
+   export default function ArticleLink(props: ArticleLinkProps) {
 
      const [articleInfo, setArticleInfo] = useState<Item | any>({});
      const [error, setError] = useState(false);
@@ -39,13 +39,13 @@ In this section, you will create an interface that allows users to view and read
      )
    }
    ```
-   If you're curious about the interfaces in this file, feel free to read up on them [here](https://www.typescriptlang.org/docs/handbook/interfaces.html). This file contains, you guessed it, a React component called `ArticleCard` that you are responsible for building on your own. This component can be imported into your `App.tsx` file the same way that GluestackUI components were imported in the previous workshop.
+   If you're curious about the interfaces in this file, feel free to read up on them [here](https://www.typescriptlang.org/docs/handbook/interfaces.html). This file contains, you guessed it, a React component called `ArticleLink` that you are responsible for building on your own. This component can be imported into your `App.tsx` file the same way that GluestackUI components were imported in the previous workshop.
 
 2. Using the URL mentioned in Part 0, implement data fetching and displaying for the relevant HackerNews story.
 
 3. Your component should return a blue `<Text/>` element that opens the URL for its respective story when pressed. To accomplish this, use [Expo Web Browser](https://docs.expo.dev/versions/latest/sdk/webbrowser/).
 
-4. In `App.tsx`, use the `.map()` method to render multiple instances of your nes `ArticleCard` component instead of `Text` components.
+4. In `App.tsx`, use the `.map()` method to render multiple instances of your nes `ArticleLink` component instead of `Text` components.
 
 5. Lastly, add a header to `App.tsx` that says "Top 10 from HackerNews".
 
