@@ -3,6 +3,7 @@
 Before you begin, you will need to install the following software:
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Node.js](https://nodejs.org/en)
+- [Expo Go](https://expo.dev/go) (a mobile app)
 
 macOS users will additionally need:
 - [Homebrew](https://brew.sh/)
