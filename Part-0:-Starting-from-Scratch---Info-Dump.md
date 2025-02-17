@@ -1,3 +1,13 @@
+## Prerequisites
+
+Before you begin, you will need to install the following software:
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [Node.js](https://nodejs.org/en)
+
+macOS users will additionally need:
+- [Homebrew](https://brew.sh/)
+- [Watchman](https://formulae.brew.sh/formula/watchman#default)
+
 ## Getting Started
 1. Open up your terminal (Git Bash for Windows users) and navigate to your designated code directory.
    For me, it's `~/Code`.
